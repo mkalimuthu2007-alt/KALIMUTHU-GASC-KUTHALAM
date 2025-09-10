@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Shop</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Products</h2>
+    <div class="products" id="product-list">
+      <!-- Products will be inserted by JS -->
+    </div>
+
+    <h2>Your Cart</h2>
+    <div class="cart" id="cart-items">
+      <p>No items in cart.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Shop. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
